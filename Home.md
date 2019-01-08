@@ -8,4 +8,4 @@
 > * **License:** [GNU GPL](http://www.gnu.org/copyleft/gpl.html) v3.0
 > * **Any restrictions to use by non-academics:** License needed
 
-![Metabolic Network Reductions](https://connect.biorxiv.org/qr/qr_img.php?id=499251)
+<a title="Follow this project on ResearchGate" href="https://www.researchgate.net/project/Constraint-Based-Reconstruction-and-Analysis-COBRA"><img src="https://www.researchgate.net/images/public/profile_share_badge.png" alt="Follow this project on ResearchGate" /></a>
