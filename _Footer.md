@@ -1,1 +1,1 @@
-Copyright © 2017-2020 [QFCA](https://mtefagh.github.io/qfca/)
+Copyright © 2017-2022 [QFCA](https://mtefagh.github.io/qfca/)
